@@ -1,0 +1,126 @@
+{
+ "map": {
+  "WB": "folder_7529344301809356",
+  "IMA": "folder_7530468199120707",
+  "CASE": "folder_7529344368916179",
+  "THINK": "folder_7529344607992506",
+  "SKILL": "folder_7531515906907483",
+  "OTHER": "folder_7531518691925450",
+  "UNC": "folder_7533407491874269",
+  "OAI": "folder_7539200912002191"
+ },
+ "batches": [
+  {
+   "folder": "WB",
+   "fid": "folder_7529344301809356",
+   "urls": [
+    "https://mp.weixin.qq.com/s?__biz=MzY4NTI4NDQ4OA==&mid=2247484775&idx=1&sn=c6aa46e25ffc33c7d15453394b88dc31&chksm=f2e053fd464e0d1343686edd084e001d51d35e2ddfb7e9e3beb7cb6f877362492b1d036d30a2#rd",
+    "https://mp.weixin.qq.com/s?__biz=MzY5MTE4MDE5OA==&mid=2247485586&idx=1&sn=8b5f95944c43936724b2ff5ed5cb15be&chksm=f521af56f8e32d803c705fef0ab326dcf3ebfeffa0f0f4bd748cf3f98917d726aa7a6b0cab43#rd",
+    "https://mp.weixin.qq.com/s?__biz=MzcwMTQ1NTU3NQ==&mid=2247484114&idx=1&sn=0a7c10ab17d6096ee16301dbd660f9c8&chksm=f55710facb3a939b4c880db5d6a8c7c7ab58a3b24b1b4bc3e3fabdb4c2a4b8727817da88564f#rd",
+    "https://mp.weixin.qq.com/s?__biz=MzU3MDAwNjAwNQ==&mid=2247484109&idx=1&sn=75663f3a85e4cfb64c636f9737e02bbb&chksm=fdf7e18798a7e9b6fd01eb4aaef4363f9dbb19f5963245324ffde5b0aa7916414df3562418a2#rd",
+    "https://mp.weixin.qq.com/s?__biz=MzIwNDQ2NTM2Mg==&mid=2247488495&idx=1&sn=e70004173add5f2227b9d970a49b3fde&chksm=968e9d2303906f34f2f0cae78fbba5a8a733ceacbe8ba3b14f17c19b318b78448cbdc179c920#rd",
+    "https://mp.weixin.qq.com/s?__biz=MjM5MzE2MTE4NQ==&mid=2650058670&idx=1&sn=8c11122ddee235e8f8b5a5f49e5b5058&chksm=bf44c2b1c6ab8c6435f8dfbbfb457866b34ff8a35465c3a71914b2441b35703670596dff7f9b#rd",
+    "https://mp.weixin.qq.com/s?__biz=MzY5MDM4NzY1Mw==&mid=2247484864&idx=1&sn=9fc1da8aae56e195fe570978347191cb&chksm=f2d3a25901dc5675b5ae930ba2266e5d9bb95d282d74d31f1260786866675872675272dd8ab6#rd",
+    "https://mp.weixin.qq.com/s?__biz=MzcwMzQ4MDg5Nw==&mid=2247483658&idx=1&sn=c806c80ff921c4246c4762ec8f836850&chksm=f5126d60c71fb6f644eaf7b66edfdad7711760a970cec2be07c2c86b4a3ea3f0460dc962288b#rd",
+    "https://mp.weixin.qq.com/s?__biz=MzY4NjM1OTU1MA==&mid=2247485220&idx=1&sn=7b5b40644b0741ec1baf710f369ecc07&chksm=f252efedd3286fd187fca91f210653c7633e3a214684e7a447f907a8cb0714e1c10552457b00#rd",
+    "https://mp.weixin.qq.com/s?__biz=MzY4NjQ3NTM1OQ==&mid=2247483672&idx=1&sn=3b3fa706a4bc95730bec0a3e0dd35eb5&chksm=f20e44d809385823aa71ea0c663fc4d8bb298437774f7d74ab5a5043333e9493345d49a8a790#rd"
+   ]
+  },
+  {
+   "folder": "WB",
+   "fid": "folder_7529344301809356",
+   "urls": [
+    "https://mp.weixin.qq.com/s?__biz=MzI3MzcxMDExNg==&mid=2247484466&idx=1&sn=d42aa8fc397ea50445879edd5e427a2d",
+    "https://mp.weixin.qq.com/s?__biz=MzYyMjA2NDI2MQ==&mid=2247486985&idx=1&sn=fb2673a3a06a73d4d79146e8cb2b724a",
+    "https://mp.weixin.qq.com/s?__biz=MzI1MjUxNzczNA==&mid=2247487611&idx=1&sn=d08f05441c1c09c0cc18422f8775d50b",
+    "https://mp.weixin.qq.com/s?__biz=MzkyMjQ0Mjc4MQ==&mid=2247486170&idx=1&sn=ebc17b98b757c3a7a4e7d5ffca0a4bd7",
+    "https://mp.weixin.qq.com/s?__biz=MzYzNzk2MDI3MA==&mid=2247484997&idx=1&sn=e623bbe51206024275b9d6b921ca9ee1",
+    "https://mp.weixin.qq.com/s?__biz=MzYzNTY0NTQxOQ==&mid=2247484454&idx=1&sn=b90af97768db036bbe61e22e928a955f",
+    "https://mp.weixin.qq.com/s?__biz=MzI4MjQzODI5NA==&mid=2247485694&idx=1&sn=835c73e05e55cff9a2c8c06de4dd0362"
+   ]
+  },
+  {
+   "folder": "SKILL",
+   "fid": "folder_7531515906907483",
+   "urls": [
+    "https://mp.weixin.qq.com/s?__biz=MzYzMjg0MTk5MA==&mid=2247485729&idx=1&sn=c5852bd0c1949862fc231f6e9926b7da&chksm=f1abf33641fe846e64b9d1067dfe7cd246d4d17287be8f032bb41d824ed1b5efdcea967d6fb8#rd",
+    "https://mp.weixin.qq.com/s?__biz=MzcwODQ1MTA3Mw==&mid=2247483724&idx=1&sn=f9c79cfe234d0ec3732d450a98215d6f&chksm=f48067fce3bd921f887cba5a7ffd17df3cdb78a287a408c297068c36d6fe31fa7fc3143746a0#rd",
+    "https://mp.weixin.qq.com/s?__biz=Mzg2MDY5NjY1Mg==&mid=2247484761&idx=1&sn=eb1694590757ee2061a2f60bb528a1b2",
+    "https://mp.weixin.qq.com/s?__biz=MjM5MzE2MTE4NQ==&mid=2650058516&idx=1&sn=c608d4d84f21e7947644b3c16de10644",
+    "https://mp.weixin.qq.com/s?__biz=MzYzOTc4NTQ0MA==&mid=2247483973&idx=1&sn=46badd26c46e4502a1cefae15d112b88",
+    "https://mp.weixin.qq.com/s?__biz=MzA5ODUxMjIzNg==&mid=2447656488&idx=1&sn=f5e59bd03aef99797ebb794473c4342b",
+    "https://mp.weixin.qq.com/s?__biz=MzA5NzQwNjQ4MA==&mid=2651166768&idx=1&sn=ce060c3f8b10d0b68845c9874e7e0f30",
+    "https://mp.weixin.qq.com/s?__biz=MzY5NjU0NDgxNg==&mid=2247483746&idx=1&sn=fff2c223810949ab87dbce92e3138cce",
+    "https://mp.weixin.qq.com/s?__biz=Mzg4NDE2NzYyMQ==&mid=2247485134&idx=1&sn=8c1abb79edd97e98fda6139e8ff5fbd9",
+    "https://mp.weixin.qq.com/s?__biz=MzYzOTQ1ODQxOQ==&mid=2247484857&idx=1&sn=f8a6f9a7ec6bc55fbcdaa4876812f530"
+   ]
+  },
+  {
+   "folder": "SKILL",
+   "fid": "folder_7531515906907483",
+   "urls": [
+    "https://mp.weixin.qq.com/s?__biz=MzY5ODIzNTY3OQ==&mid=2247483894&idx=4&sn=7085eb02be22e3162969fed84fdab33b",
+    "https://mp.weixin.qq.com/s?__biz=MzA3NTAzMjQxNw==&mid=2448032655&idx=1&sn=c4724ff6aa52ef5debd49406e47dd408",
+    "https://mp.weixin.qq.com/s?__biz=MzIyNDI4NzE5OQ==&mid=2247483853&idx=1&sn=742dc5eb888914f37f654bc8c22c4a78",
+    "https://mp.weixin.qq.com/s?__biz=MzcwMjIwMTkzNQ==&mid=2247484134&idx=1&sn=a2eba369814df63abe3660533e03b023",
+    "https://mp.weixin.qq.com/s?__biz=MzE5ODE3NjIxMw==&mid=2247484719&idx=1&sn=0f5f4423571fe167b9f34c71be7fe84a&chksm=979052a9666d540c67b983b215b3fbf20b55d244d2104faa742a043c189058039a5f4e722792"
+   ]
+  },
+  {
+   "folder": "CASE",
+   "fid": "folder_7529344368916179",
+   "urls": [
+    "https://mp.weixin.qq.com/s?__biz=MzAwNTc2NTE0NA==&mid=2247490733&idx=1&sn=dd137ff77dc5bd47739e4dd73bfc1d32",
+    "https://mp.weixin.qq.com/s?__biz=MzAxNDUwMzc5MQ==&mid=2451714198&idx=1&sn=b5a0bb01e774abb7b2bb287aae90c47c",
+    "https://mp.weixin.qq.com/s?__biz=Mzk1Nzk5NTk3MA==&mid=2247483838&idx=1&sn=5e725c076e5eab92a9435177311362d4",
+    "https://mp.weixin.qq.com/s?__biz=MzY5NDM5MTM2Mg==&mid=2247483710&idx=1&sn=62b7b93d3321741e709b3061fe82fce4",
+    "https://mp.weixin.qq.com/s?__biz=MzA3OTAxMDQzNQ==&mid=2650721647&idx=4&sn=b361370d97e20de417bc79ff57fc3a16",
+    "https://mp.weixin.qq.com/s?__biz=MzcwMTMxMDI2NQ==&mid=2247491162&idx=1&sn=b7333d21e186e964b0065cbfbf233af5&chksm=f59e0432c435de5a4cd014cc0b5b709e6e902a743e856a3ab9dc3d3ec3902a4dd4f60d7d35f6"
+   ]
+  },
+  {
+   "folder": "OTHER",
+   "fid": "folder_7531518691925450",
+   "urls": [
+    "https://mp.weixin.qq.com/s?__biz=MzY5NTI3MDc0Ng==&mid=2247484658&idx=1&sn=25a925840a3758aad891a62fb3a45a8c",
+    "https://mp.weixin.qq.com/s?__biz=MzA4MDc3MzE1NQ==&mid=2654006298&idx=4&sn=d5bebf7a33a0a103d0915abb14bb2c52",
+    "https://mp.weixin.qq.com/s?__biz=MzA5NDM4MjMxOQ==&mid=2447579302&idx=1&sn=86c95938813e1d8054e04cce717cdf6e",
+    "https://mp.weixin.qq.com/s?__biz=MjM5NzM3NTMwMA==&mid=2650068047&idx=1&sn=92e5fb31ef6575ad6c1a3af1cf44abfb",
+    "https://mp.weixin.qq.com/s?__biz=MzkwMTc4NTkwNg==&mid=2247492619&idx=1&sn=0ed52c69b55158b8b1edc0ece99307e3",
+    "https://mp.weixin.qq.com/s?__biz=MzkzNjkzMDA5Mw==&mid=2247484231&idx=1&sn=cc40df756ea82f7473d2fd8a9d6bc739&chksm=c3bbb19bc193319398c43d381661a65f20863b3be1d63ae9dc93a71e24ab0eba935b5aedd389",
+    "https://mp.weixin.qq.com/s?__biz=MzY4MjMzMTA0Ng==&mid=2247486126&idx=1&sn=5c8326a4f1264f145de0f170b08809db&chksm=f2e82f03e7b16c3901c49629c208562a76c993d21a3175ae625bacc26c3e5b581efbd968f7c0",
+    "https://mp.weixin.qq.com/s?__biz=MTQzMjE1NjQwMQ==&mid=2656218840&idx=3&sn=39fde1971eed5754fde84144c3dd1d64&chksm=678e26bbc5cdec43367b82b2d252e52be95ac0b2654b5aadbc231803ed719e3a0177271b92f0",
+    "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247727163&idx=1&sn=c5e0791f6209d1cac0ffaa4dcd6f500b&chksm=e9098b04fb22b9a64005c42c014ffdfcf927afcb438741017f34dfacfbbb3ee90bc0ab21e18c",
+    "https://mp.weixin.qq.com/s?__biz=MzIxOTIxMDY4OQ==&mid=2650164505&idx=1&sn=5a78adf37589b71237120b983a552245&chksm=8e702405d89a25a5e5c8ec547bec33ce33cee3e4fcd97dd63b18e28ffecd5f0bba6f29f8797d"
+   ]
+  },
+  {
+   "folder": "OTHER",
+   "fid": "folder_7531518691925450",
+   "urls": [
+    "https://mp.weixin.qq.com/s?__biz=MzYzOTI5MDU1Mg==&mid=2247483912&idx=1&sn=2abc376630848e62f5b2b17a7229d3d0&chksm=f106cd19f845aab6f64dc7384ed953568e5af259e46fae1a8cf71953c1fbfa80efbb141c7ea1",
+    "https://mp.weixin.qq.com/s?__biz=MzU4NDk1MTI1OQ==&mid=2247484182&idx=1&sn=913bb26ea9bad107c004046edde4ed9f&chksm=fce236c6be52eba15210d49d7a4868b2d759ec4ea4413d90f5a5bcc08e336162dc56d26e4ce5",
+    "https://mp.weixin.qq.com/s?__biz=Mzg4MDE4MTM3Mg==&mid=2247483780&idx=1&sn=49866492c58cf3a2f2e37919b919955a&chksm=cef5d523a59842deeda9c055ae2961f09e3e8c20ed53b778b94d360ab7223073a3fd5018423b",
+    "https://mp.weixin.qq.com/s?__biz=MzA3MTA0NjMwOA==&mid=2662632110&idx=1&sn=3df429828a006d3d5f20b4ad85810bdd&chksm=85e1d20c0b700cabf308437669fc6e237b6438c71ba5fd486f4bd723f19a9d81510bdd84d6a0"
+   ]
+  },
+  {
+   "folder": "THINK",
+   "fid": "folder_7529344607992506",
+   "urls": [
+    "https://mp.weixin.qq.com/s?__biz=MzA3NDUxMTUxOQ==&mid=2455291485&idx=1&sn=691fa0dcfe2cc8a55875f33de03fdb8d",
+    "https://mp.weixin.qq.com/s?__biz=MzU2OTk1NzQ3Mw==&mid=2247486064&idx=1&sn=256c4050ccc7fd202d70e0eda9589768",
+    "https://mp.weixin.qq.com/s?__biz=MzY4MTQxMDA4Mw==&mid=2247484442&idx=1&sn=8fc36aa8c31105ea4cce1a88fa278ab4&chksm=f2aabac2b308050ac6e801a1d2603089de22f7a30a56f3c1609622b30535ff1a4fa0dff53711"
+   ]
+  },
+  {
+   "folder": "IMA",
+   "fid": "folder_7530468199120707",
+   "urls": [
+    "https://mp.weixin.qq.com/s?__biz=MzkzODY1MDgwNQ==&mid=2247489270&idx=1&sn=ca06e11c7af0d963bb9097110307cae5",
+    "https://mp.weixin.qq.com/s?__biz=MzY5MjQ0OTk0OQ==&mid=2247483976&idx=1&sn=d9374260d46b21f71a30ddaff3925e72",
+    "https://mp.weixin.qq.com/s?__biz=MzI4NDU5NTUxMA==&mid=2247484404&idx=1&sn=aa170b8d412aee3385b1ca386c1544c7"
+   ]
+  }
+ ]
+}
